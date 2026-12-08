@@ -1,0 +1,11 @@
+{
+  "name": "u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Writes one line to /output/entry.txt: your houseplant's one-line performance review of you as a caretaker, in the plant's own voice \u2014 199 chars max.",
+  "license": "MIT",
+  "scripts": {
+    "entry": "MAKEFUN_OUTPUT_DIR=out node main.ts"
+  }
+}
